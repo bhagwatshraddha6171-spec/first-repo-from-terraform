@@ -1,2 +1,3 @@
 # first-repo-from-terraform
-my first terraform repo to add on github
+this is just a example of repo
+
